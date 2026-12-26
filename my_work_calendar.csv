@@ -1,0 +1,11 @@
+Subject,Start Date,Start Time,End Date,End Time,All Day Event,Description,Location,Private
+Standup,11/17/2025,09:00 AM,11/17/2025,09:15 AM,False,,,False
+Standup,11/18/2025,09:00 AM,11/18/2025,09:15 AM,False,,,False
+Standup,11/19/2025,09:00 AM,11/19/2025,09:15 AM,False,,,False
+All-Day Offsite,11/20/2025,08:00 AM,11/20/2025,05:00 PM,True,,,False
+Standup,11/20/2025,09:00 AM,11/20/2025,09:15 AM,False,,,False
+Standup,11/21/2025,09:00 AM,11/21/2025,09:15 AM,False,,,False
+Friday Review,11/21/2025,03:00 PM,11/21/2025,04:00 PM,False,,,False
+Dentist,12/10/2025,10:00 AM,12/10/2025,11:00 AM,False,,,False
+Yoga,12/11/2025,12:00 PM,12/11/2025,01:00 PM,False,,,False
+Dentist,12/11/2025,05:00 PM,12/11/2025,06:00 PM,False,,,False
