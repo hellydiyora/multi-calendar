@@ -1,0 +1,19 @@
+create calendar --name "Work" --timezone "America/New_York"
+create calendar --name "Home" --timezone "America/Los_Angeles"
+list calendars
+use calendar --name "Work"
+create event "Standup" from 2025-11-17T09:00 to 2025-11-17T09:15 repeats MTWRF for 5 times
+create event "All-Day Offsite" on 2025-11-20
+create event "Friday Review" from 2025-11-21T15:00 to 2025-11-21T16:00
+print events on 2025-11-17
+use calendar --name "Home"
+create event "Dentist" from 2025-12-01T14:00 to 2025-12-01T15:00
+create event "Yoga" from 2025-12-01T09:00 to 2025-12-01T10:00
+print events on 2025-12-01
+copy event "Dentist" on 2025-12-01T14:00 --target "Work" to 2025-12-10T10:00
+copy events on 2025-12-01 --target "Work" to 2025-12-11
+use calendar --name "Work"
+print events on 2025-12-10
+print events on 2025-12-11
+export cal my_work_calendar.csv
+exit

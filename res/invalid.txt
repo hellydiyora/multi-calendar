@@ -1,0 +1,6 @@
+create calendar --name "TestCal" --timezone "America/New_York"
+use calendar --name "TestCal"
+create event "Good Event" from 2025-01-01T10:00 to 2025-01-01T11:00
+edit event subject "Good Event" from 2025-01-01T10:00 to 2025-01-01T11:00 "New Name"
+print events on 2025-01-01
+exit
